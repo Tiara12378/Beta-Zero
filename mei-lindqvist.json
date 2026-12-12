@@ -1,0 +1,67 @@
+{
+  "founder_name": "Mei Lindqvist",
+  "founder_slug": "mei-lindqvist",
+  "weighted_total": 4.15,
+  "rows": [
+    {
+      "founder_name": "Mei Lindqvist",
+      "quality": "Founder-market insight",
+      "weight": 0.25,
+      "score": 5,
+      "score_band": "strong",
+      "quote": "Called a sterile services manager at a Norwegian hospital Mei mentioned but did not put forward as a reference. She said Mei understood the tray problem better than any vendor who had called on her.",
+      "source_file": "mei-lindqvist_reference-note_04.txt",
+      "record_id": "SR-072",
+      "reference_origin": "found by Greylock",
+      "weighted_score": 1.25
+    },
+    {
+      "founder_name": "Mei Lindqvist",
+      "quality": "Technical ability",
+      "weight": 0.25,
+      "score": 5,
+      "score_band": "strong",
+      "quote": "Spoke with the former CTO of the group that bought Nordvik Health. He confirmed the shift solver was Mei's design and said it still runs in eleven hospitals.",
+      "source_file": "mei-lindqvist_reference-note_03.txt",
+      "record_id": "SR-070",
+      "reference_origin": "found by Greylock",
+      "weighted_score": 1.25
+    },
+    {
+      "founder_name": "Mei Lindqvist",
+      "quality": "Execution track record",
+      "weight": 0.2,
+      "score": 3,
+      "score_band": "middling",
+      "quote": "The sterile tray insight is the most original thing I've heard from the three. Execution record is one solid exit and one early exit she owns up to.",
+      "source_file": "mei-lindqvist_partner-note_02.txt",
+      "record_id": "SR-065",
+      "reference_origin": "found by Greylock",
+      "weighted_score": 0.6
+    },
+    {
+      "founder_name": "Mei Lindqvist",
+      "quality": "Learning speed",
+      "weight": 0.15,
+      "score": 4,
+      "score_band": "strong",
+      "quote": "Called a Quillmark co-founder Mei did not list. He confirmed she co-founded it and argued for the audit-trail pivot. They didn't take it and he now thinks she was right.",
+      "source_file": "mei-lindqvist_reference-note_02.txt",
+      "record_id": "SR-068",
+      "reference_origin": "found by Greylock",
+      "weighted_score": 0.6
+    },
+    {
+      "founder_name": "Mei Lindqvist",
+      "quality": "Recruiting pull",
+      "weight": 0.15,
+      "score": 3,
+      "score_band": "middling",
+      "quote": "Same person on her style: blunt in meetings and slow to praise. He said two Quillmark engineers asked to move to her side of the team before she left.",
+      "source_file": "mei-lindqvist_reference-note_02.txt",
+      "record_id": "SR-069",
+      "reference_origin": "found by Greylock",
+      "weighted_score": 0.45
+    }
+  ]
+}

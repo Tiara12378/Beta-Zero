@@ -1,0 +1,67 @@
+{
+  "founder_name": "Priya Raman",
+  "founder_slug": "priya-raman",
+  "weighted_total": 3.65,
+  "rows": [
+    {
+      "founder_name": "Priya Raman",
+      "quality": "Founder-market insight",
+      "weight": 0.25,
+      "score": 4,
+      "score_band": "strong",
+      "quote": "Q: What do you know about this buyer that others miss? A: The controller is not the buyer, the CFO is, but the controller can kill the deal. Every tool I've seen sells to the wrong one first.",
+      "source_file": "priya-raman_transcript_01.txt",
+      "record_id": "SR-002",
+      "reference_origin": "found by Greylock",
+      "weighted_score": 1.0
+    },
+    {
+      "founder_name": "Priya Raman",
+      "quality": "Technical ability",
+      "weight": 0.25,
+      "score": 4,
+      "score_band": "strong",
+      "quote": "Spoke with a former Kitebase engineer Priya did not list. He said she wrote the early ledger API herself and pushed it from priyaraman-dev, but stepped back from code after month six. Most of the later commits were his.",
+      "source_file": "priya-raman_reference-note_04.txt",
+      "record_id": "SR-023",
+      "reference_origin": "found by Greylock",
+      "weighted_score": 1.0
+    },
+    {
+      "founder_name": "Priya Raman",
+      "quality": "Execution track record",
+      "weight": 0.2,
+      "score": 3,
+      "score_band": "middling",
+      "quote": "Market read is real and specific. Execution story is less clean than Marcus heard: Kitebase shut down, and she was vague on what she owned versus the team.",
+      "source_file": "priya-raman_partner-note_02.txt",
+      "record_id": "SR-017",
+      "reference_origin": "found by Greylock",
+      "weighted_score": 0.6
+    },
+    {
+      "founder_name": "Priya Raman",
+      "quality": "Learning speed",
+      "weight": 0.15,
+      "score": 4,
+      "score_band": "strong",
+      "quote": "Same engineer on the shutdown: the card pivot was her call and it was fast and right. The payments partner exit was not her fault, but she was slow to tell the team. He would work with her again but not for less than market pay.",
+      "source_file": "priya-raman_reference-note_04.txt",
+      "record_id": "SR-024",
+      "reference_origin": "found by Greylock",
+      "weighted_score": 0.6
+    },
+    {
+      "founder_name": "Priya Raman",
+      "quality": "Recruiting pull",
+      "weight": 0.15,
+      "score": 3,
+      "score_band": "middling",
+      "quote": "Recruiting signal is two written yeses, which is good. I'd want one reference she didn't pick before I rate her above the others.",
+      "source_file": "priya-raman_partner-note_02.txt",
+      "record_id": "SR-018",
+      "reference_origin": "found by Greylock",
+      "weighted_score": 0.45
+    }
+  ]
+}

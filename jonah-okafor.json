@@ -1,0 +1,67 @@
+{
+  "founder_name": "Jonah Okafor",
+  "founder_slug": "jonah-okafor",
+  "weighted_total": 2.9,
+  "rows": [
+    {
+      "founder_name": "Jonah Okafor",
+      "quality": "Founder-market insight",
+      "weight": 0.25,
+      "score": 4,
+      "score_band": "strong",
+      "quote": "Marcus marked him down on pitch. I'd mark him up on insight. The backhaul point is specific and I haven't heard it from anyone else selling into carriers.",
+      "source_file": "jonah-okafor_partner-note_02.txt",
+      "record_id": "SR-041",
+      "reference_origin": "found by Greylock",
+      "weighted_score": 1.0
+    },
+    {
+      "founder_name": "Jonah Okafor",
+      "quality": "Technical ability",
+      "weight": 0.25,
+      "score": 3,
+      "score_band": "middling",
+      "quote": "Spoke with a former Parcelwise engineer Jonah did not list. Says the routing engine was Jonah's work and the public repo matches what shipped. He left for a larger company and would not rejoin right away.",
+      "source_file": "jonah-okafor_reference-note_04.txt",
+      "record_id": "SR-047",
+      "reference_origin": "found by Greylock",
+      "weighted_score": 0.75
+    },
+    {
+      "founder_name": "Jonah Okafor",
+      "quality": "Execution track record",
+      "weight": 0.2,
+      "score": 2,
+      "score_band": "weak",
+      "quote": "Two companies and neither one broke out. Ferrolab stalled at 30 customers and Parcelwise wound down. Hard to see the outcome here yet.",
+      "source_file": "jonah-okafor_partner-note_01.txt",
+      "record_id": "SR-038",
+      "reference_origin": "found by Greylock",
+      "weighted_score": 0.4
+    },
+    {
+      "founder_name": "Jonah Okafor",
+      "quality": "Learning speed",
+      "weight": 0.15,
+      "score": 3,
+      "score_band": "middling",
+      "quote": "Q: When did you change course fast? A: Parcelwise. We started selling to restaurants, lost three months, then switched to florists after one week of calls. Revenue doubled in the next quarter.",
+      "source_file": "jonah-okafor_transcript_01.txt",
+      "record_id": "SR-031",
+      "reference_origin": "found by Greylock",
+      "weighted_score": 0.45
+    },
+    {
+      "founder_name": "Jonah Okafor",
+      "quality": "Recruiting pull",
+      "weight": 0.15,
+      "score": 2,
+      "score_band": "weak",
+      "quote": "Recruiting is the gap. One ops hire and no engineers named. I'd want to see who he can bring before rating him above Priya on team.",
+      "source_file": "jonah-okafor_partner-note_02.txt",
+      "record_id": "SR-042",
+      "reference_origin": "found by Greylock",
+      "weighted_score": 0.3
+    }
+  ]
+}
