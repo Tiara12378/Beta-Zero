@@ -30,3 +30,5 @@ For example:
 A claim marked **matched** is supported by the corresponding snapshot entry. A **mismatch** must identify the specific conflicting details. An **unverified** claim is one that cannot be confirmed from the available snapshot.
 
 The evidence files preserve the source material and verification trail. They do not determine founder scores or rankings.
+
+* OpenRouter sign-up kept failing with "Verification didn't complete in time"
